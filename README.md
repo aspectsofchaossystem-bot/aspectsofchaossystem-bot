@@ -7,6 +7,7 @@ A website for Vancity Tropical Plants with a private AI-powered plant inventory 
 - `frontend/` - Public website (React + Vite)
 - `admin/` - Private inventory admin panel (React + Vite)
 - `backend/` - API server (Express + MongoDB)
+- `mobile/` - Gibberlink real-time translator app (Expo React Native for iOS + Android)
 
 ## Setup
 
@@ -16,5 +17,6 @@ A website for Vancity Tropical Plants with a private AI-powered plant inventory 
 cd backend && npm install
 cd ../admin && npm install
 cd ../frontend && npm install
+cd ../mobile && npm install
 
 
