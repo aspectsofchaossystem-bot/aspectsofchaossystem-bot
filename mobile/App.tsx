@@ -131,7 +131,7 @@ export default function App() {
             history.map((item) => (
               <View key={item.id} style={styles.historyItem}>
                 <Text style={styles.historySource}>{item.source}</Text>
-                <Text style={styles.historyArrow}>-></Text>
+                <Text style={styles.historyArrow}>{"->"}</Text>
                 <Text style={styles.historyTarget}>{item.result.english || "-"}</Text>
               </View>
             ))
